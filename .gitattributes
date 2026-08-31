@@ -1,0 +1,10 @@
+# The zip that ships to participants is built from the working copy, so line
+# endings here are not cosmetic.
+#
+# run.sh must stay LF: a CRLF shebang fails on macOS with "bad interpreter".
+# run.bat must stay CRLF: cmd mis-parses multi-line blocks with LF endings.
+run.sh          text eol=lf
+run.bat         text eol=crlf
+*.py            text eol=lf
+bsc5_stars.csv  text eol=lf
+*.png           binary
